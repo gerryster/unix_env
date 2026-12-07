@@ -1,2 +1,17 @@
+# reload with `herdr server reload-config`
+onboarding = false
 [keys]
-prefix = "ctrl+x"
+prefix = "ctrl+h"
+
+[[keys.command]]
+# herdr plugin install lmilojevicc/herdr-last
+key = "prefix+."
+type = "plugin_action"
+command = "herdr-last.toggle-tab"
+description = "Toggle to last tab"
+
+[ui.toast]
+delivery = "system"
+
+[ui]
+show_agent_labels_on_pane_borders = true
